@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>OPERATION SHADOW — Owen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game"></main>
+
+  <header class="topbar">
+    <section class="mission-card">
+      <div class="eyebrow">OPERATION SHADOW</div>
+      <strong>OWEN · FIELD AGENT</strong>
+      <div id="missionText">MISSION 01 — Reach the blue beacon</div>
+    </section>
+    <section class="status-card">
+      <span>HQ LINK <b class="online">ONLINE</b></span>
+      <span>AGENT <b>OWEN</b></span>
+    </section>
+  </header>
+
+  <div class="help-tip" id="helpTip">Move Owen with the controls. Explore the green compound.</div>
+
+  <section class="move-pad" aria-label="Movement controls">
+    <button class="blank" tabindex="-1"></button><button data-move="forward">▲</button><button class="blank" tabindex="-1"></button>
+    <button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button>
+  </section>
+
+  <section class="action-pad">
+    <button id="satelliteBtn">🛰 SATELLITE</button>
+    <button id="jumpBtn">JUMP</button>
+  </section>
+
+  <section id="satellitePanel" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div><div class="eyebrow">SECURE COMMUNICATION</div><h2>HEADQUARTERS LINK</h2></div>
+        <button id="closeSatellite" class="close">✕</button>
+      </div>
+      <p class="hq-line">HQ: “Owen, satellite view is ready. This is a simulated map of your training area.”</p>
+      <div class="sat-map">
+        <div class="sat-road road-a"></div><div class="sat-road road-b"></div>
+        <div class="sat-building b1"></div><div class="sat-building b2"></div>
+        <div class="sat-building b3"></div><div class="sat-building b4"></div>
+        <div class="sat-marker"></div><div class="sat-label">TRAINING ZONE · SIMULATED FEED</div>
+        <div class="scan"></div>
+      </div>
+      <p class="small-note">Fictional in-game satellite interface — it does not connect to real satellites.</p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
